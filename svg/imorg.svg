@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2E8AF6"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="gl" x1=".3" y1="0" x2=".7" y2="1">
+      <stop offset="0%" stop-color="#fff" stop-opacity=".2"/>
+      <stop offset="50%" stop-color="#fff" stop-opacity=".02"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Back card -->
+  <rect x="46" y="2" width="150" height="150" rx="20" fill="url(#bg)" stroke="#222238" stroke-width="3.5"/>
+  <rect x="46" y="2" width="150" height="150" rx="20" fill="url(#gl)"/>
+
+  <!-- Middle card -->
+  <rect x="24" y="24" width="150" height="150" rx="20" fill="url(#bg)" stroke="#222238" stroke-width="3.5"/>
+  <rect x="24" y="24" width="150" height="150" rx="20" fill="url(#gl)"/>
+
+  <!-- Front card -->
+  <rect x="2" y="46" width="150" height="150" rx="20" fill="url(#bg)" stroke="#222238" stroke-width="3.5"/>
+  <rect x="2" y="46" width="150" height="150" rx="20" fill="url(#gl)"/>
+
+  <!-- "im" letters on front card -->
+  <g opacity=".7">
+    <!-- i dot -->
+    <circle cx="42" cy="90" r="7" fill="#222238"/>
+    <!-- i stem -->
+    <line x1="42" y1="108" x2="42" y2="162" stroke="#222238" stroke-width="13" stroke-linecap="round"/>
+    <!-- m -->
+    <path d="M65 162v-50c0-24 24-24 24 0v50m0-50c0-24 24-24 24 0v50" fill="none" stroke="#222238" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

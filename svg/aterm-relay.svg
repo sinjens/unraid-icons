@@ -1,0 +1,10 @@
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <!-- aterm app mark: a terminal prompt on a dark rounded tile, with a status dot.
+       This is the static source icon (convert to .ico/.icns/.png for packaging). The running app
+       draws this same mark on a canvas and recolours the dot to show aggregate session state
+       (green = a Claude is working, amber = needs attention, muted = all idle). -->
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="#181825" stroke="#313244" stroke-width="8"/>
+  <text x="44" y="150" font-family="Consolas, 'Cascadia Code', monospace" font-size="120" font-weight="700" fill="#89b4fa">&gt;</text>
+  <rect x="120" y="150" width="76" height="20" fill="#89b4fa"/>
+  <circle cx="196" cy="196" r="34" fill="#6c7086" stroke="#181825" stroke-width="12"/>
+</svg>
