@@ -22,6 +22,7 @@ Each template points at the raw PNG:
 | `competitive-shooting` | competitive-shooting |
 | `competitive-shooting-id` | competitive-shooting-id (sjogin's shield in the app's amber) |
 | `pubg-matchstats` | PUBG-Matchstats |
+| `sharing-is-caring` | sharing-is-caring (a heart with an upward share arrow — rose on the dark tile) |
 | `sjogin`, `netlog`, `regnskap`, `imorg`, `aterm-relay` | the apps' own marks, copied as they are |
 
 New icons follow the same look: a dark 64×64 tile with `rx="14"` and one line glyph in an accent
